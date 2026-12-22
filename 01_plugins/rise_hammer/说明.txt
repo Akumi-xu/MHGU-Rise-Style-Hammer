@@ -1,0 +1,99 @@
+曙光大锤 · 崛起风格 v0.8.9-Recomp
+
+功能与操作
+
+移动前滚补齐虫技和疾替。滚末可短按 Y 或分离布局的 R 收锤。先按住 X 或 A，四个逻辑拍内补按 ZL 可在原窗口内接虫技，已出判定的攻击不会被撤销。
+
+收锤奔跑、逃跑冲刺和转向中优先识别疾翔组合键。落地按原动作窗口交回摇杆控制，续跑后松杆可直接开始急停。保留原有落地滑行和 GU 刹步。
+
+侧向起步、掉头、翻滚后转身起步和蓄力转身的水平位移随人物朝向更新，保留原动作每帧的步长。侧滚、后滚及起蓄时的原有退步保持不变。
+
+持续推杆时，地面攻击、落地收势和侧滚、后滚可直接衔接起步。修正侧向起步与掉头的位移方向，分两帧完成翻滚末段最多 30° 的转向。回旋攻击收尾支持提前 10 帧预输入翻滚。
+
+攻击后起步、蓄力移动和地面派生改为逐帧转向。松蓄时锁定出招方向，在首段判定前完成转身。
+
+翻滚转蓄力、勇锤续蓄、疾翔及翔虫受身接攻击可以提前输入。移动蓄力松键时按当前摇杆方向出招。
+
+地面连段、攻击接翻滚和水面击反击可提前输入。敲打连段需命中才会续接。转蓄力末段可以提前按 A 切换或 B 翻滚。
+
+底部翔虫、书页、按键提示和冲击爆裂计时整体下移，与崛起太刀对齐。已补上五种铁虫丝技、疾翔、悬停和翔虫受身的绳索，以及锤头、虫丝和追击的细碎粒子。插件与特效库需要一起更新。普通蓄力用暖金色，武用蓝色，勇用紫色。水面击用水环，成功反击追加白光。虫技以青绿色为主。整包更新时请保留 rise_hammer_fx.arc。
+
+此前的音量调整提高持续蓄力声 3 dB，起蓄提示、拔刀末段、翻滚与先驱动作声 2 dB，武勇切换和蓄力转身的部分变体 1 至 2 dB。二、三段提示和攻击音量不变。请整包更新，插件与音效文件须配套。
+
+原地拔刀末段可预输入 B、Y、X 或 A，原地收刀末段可点 X 重新拔刀。前滚第 40 帧起可再点 B，第 50 帧接下一滚。侧滚和后滚在各自动作结束前 10 帧接受下一次 B。每次都要重新按键并满足耐力要求。纵挥第一击从第 65 帧可预输入 B，第 75 帧翻滚，按住蓄力键从第 90 帧转蓄力。
+
+拔刀步行、蓄力移动和前滚起身时可连续改方向。蓄力中松杆立即减速，停步或再起步同时按 A 可以切换蓄力。前滚第 34 帧起预输入 X 或 A，持续推杆也能在第 44 帧接招。蓄力等级计时和翻滚无敌时间沿用上一版。
+
+装备 GU 大锤，在道具箱的风格选择页选「崛起风格」并确认。首次装备会打开红书。没有偏好文件时保留公会风格。
+
+• 在已装备的「崛起风格」行按 A 或 X 编辑。L/R 切换编辑页。按 A 选一项，再按 A 确认并保存，B 返回。按 X 进入「大锤设置」，可分别设置肩键、按键提示和书页图标。
+• 崛起风格使用 GU 公会栏。任务中只停用本地猎人的狩技，保留原狩技和 SP 配置。回道具箱选择「公会」即可恢复。
+• 每次进任务从红书、普通蓄力开始。默认红书为水面击、勇、回旋攻击、续力闪避、冲击爆裂。蓝书为水面击、武、回旋攻击·蓄力、铁虫回旋攻击、天地大冲撞。
+
+• X 纵挥，连续按 X 接第二击、上捞。A 由书页选择横挥或水面击。水面击抵消来袭后按 X 或 A 捞击，也可蓄力、翻滚或留空。准备动作的有效期内可以连续抵消，进入成功动作后会正常受击。未反击时接 A 可进叩打，打中后再按 A 续段。
+• 按住蓄力键点 A，在普通蓄力和当前书页的「勇」或「武」间切换。切回普通时有短暂无敌并直接满蓄。松开蓄力键出锤。推杆或回中影响招式和位移。B 回避，Y 收锤。
+• 勇锤第一锤打出后再按住蓄力键，松手出第二锤，再蓄力接第三锤。强化后命中可追加打击，第三锤只在终击触发。勇二、勇三的衔接中有保留段数的翻滚窗口。
+• 普通满蓄推杆松键出回旋，按 X 的时点决定收尾。选「回旋攻击·蓄力」可在回旋中重新按住蓄力键，再点 A 转入勇或武。
+• ZL+X+A 疾替，接方向和 B 可先驱。持锤时 ZL+X 使用铁虫回旋攻击、冲刺破击或续力闪避。ZL+A 使用天地大冲撞或冲击爆裂。天地大冲撞消耗两虫，其余四招各一虫。冲击爆裂强化持续 60 秒，符合条件的蓄力攻击命中后延迟追击。
+• 收锤时 ZL+X 向上疾翔，ZL+A 向前，ZL+ZR 朝准星。飞行中按 A 悬停，推杆按 B 空中回避。X 可跳跃攻击。默认跟随 GU 肩键互换，持锤用蓄力键，疾翔或受身后用蓄力键+X+A 拔锤蓄力。选「分离肩键」时 R 奔跑，ZR 蓄力或拔锤蓄力。在允许受身的受击动作中按 ZL+B，可推杆选方向。
+• 持锤走落或翻滚离台后，X 跳击，按住蓄力键可空中蓄力。收锤离台可直接悬停、疾翔或拔锤。朝下坡蓄力进入滑行，松键使出空中回旋，按 B 起跳。沿途高低差由 GU 的地面和墙面碰撞决定。
+• 三个翔虫槽常驻，按崛起系列 MOD 的翔虫使 3 规则回复。保留大锤专属动作音、垫步和收势变体、强化提示音。装备和外观、怪物、最终伤害与状态结算、通用命中反馈、语音和场景沿用 GU。滑行用行进方向的实际坡度判定，部分地形与曙光有差异。
+
+安装与设置
+
+需要支持 Forge 插件和 ARC 差分合并的 Recomp。升级时先移出旧版。将包内 romfs 和说明.txt 放进 mods/RiseHammer/，确认路径为 mods/RiseHammer/romfs/nativeNX/plugins/rise_hammer.nro。在 MOD 管理器启用并重启。避免同时启用替换同一大锤动作库、判定表或公会控制入口的 MOD。若其他 MOD 改写风格页，可在 GU 选择公会后使用 Forge 配置。
+
+也可用 Forge 设置。选好角色，等动作结束后打开菜单。Windows 默认按 Insert。展开 Plugin UI 下的「大锤（Sunbreak）」。编辑红书和蓝书，点「应用并保存」。切换编辑页不会发动疾替。取消或直接关闭菜单会放弃预览。用 Forge 切换公会和崛起前请先收锤。任务中保存的风格开关从下一次出发起生效。当前风格可在「能力值」第二页查看。v0.3 和 v0.4 的原有选择沿用到红书，v0.5 至 v0.7.4 保留原有开关、两本书和肩键设置。
+
+风格开关、书页和设置按角色槽保存在 rise_hammer_a.bin 和 rise_hammer_b.bin。更换 GU 套装不会切换这两本书。停用 MOD 并重启可恢复 GU。清除偏好时，退出游戏后只移走这两个文件，保留 system。
+已测 Windows Recomp 0.23.4、Forge 2.0.0 单人。安卓、联机、实体手柄和全部武器外观未经验证。
+
+Sunbreak Hammer · Rise Style v0.8.9-Recomp
+
+Features and controls
+
+Moving forward rolls now support the missing Silkbind and scroll swaps. Tap Y or split-layout R near the end of a roll to sheathe. Hold X or A and press ZL within four ticks for eligible Silkbind routes before the attack becomes active.
+
+Wiredash inputs take priority while running, turning or sprinting away with the hammer sheathed. Landing returns control at the movement window. Releasing the stick can start braking immediately after the run resumes. Landing slides and GU braking remain.
+
+Side starts, pivots, turning roll exits and charge turns follow the current heading while retaining each frame’s stride length. Side rolls, back rolls and the original charge windups retain their own movement.
+
+Holding the stick now links ground attacks, landing recoveries and side or back rolls directly into a step. Side starts and pivots track the turn more closely. Late roll steering spreads the 30-degree correction over two frames. The spin finisher accepts a roll up to 10 frames early.
+
+Post-attack movement, charging and ground follow-ups turn progressively. Charge release locks the intended heading while the weapon turns into the swing.
+
+Queue charge after a roll or during a Courage combo, and queue attacks during Wiredash and Wirefall startup. Moving releases follow the current stick direction.
+
+Ground combos, rolls and Water Strike counters now accept early taps. Big Bang still requires contact. Queue A or B near the end of charge transitions to switch or roll.
+
+The bottom HUD now aligns with Rise Long Sword. Includes silk lines for all five Silkbind skills, Wiredash, midair stops and Wirefall, plus fine particles on swings, threads and follow-ups. Update the plugin and effect bank together. Normal charge uses gold, Strength uses blue and Courage uses violet. Water Strike uses ripples with a white flash on a successful counter. Silkbind accents use teal. Keep rise_hammer_fx.arc when updating the full package.
+
+The charge loop gains 3 dB. Charge start, late draw, rolls and Swap Evade gain 2 dB. Selected charge switch and turn sounds gain 1 to 2 dB. Higher charge levels and attack sounds are unchanged. Update the plugin and audio archive together using the full package.
+
+Near the end of a standing draw, tap B, Y, X or A to queue the next action. Tap X near the end of a standing sheath to draw again. Press B again from frame 40 of a forward roll to roll on frame 50. Side and back rolls accept B in their last 10 frames. Each roll needs a fresh press and sufficient stamina. After the first overhead smash, buffer B from frame 65 to roll on frame 75, or hold Charge to start charging on frame 90.
+
+Steer while walking with the Hammer drawn, moving during a charge or getting up from a forward roll. Release the stick to brake during a charge. A still switches charge modes when stopping or restarting from the charge loop. Buffer X or A from frame 34 of a forward roll to attack on frame 44, even with the stick held. Charge thresholds and roll invulnerability are unchanged.
+
+Equip a GU Hammer. In the Item Box style list, choose Rise Style and confirm. This opens the Red Scroll. With no preferences, Guild stays active until you opt in.
+
+• Press A or X on the equipped Rise Style row to edit. L/R changes the scroll you edit. Press A to pick a skill and A again to save. B goes back. Press X to configure the shoulder buttons, button hints and scroll icon separately.
+• Rise Style uses the Guild slot. It disables Hunter Arts for the local hunter on quests and keeps the equipped Arts and SP selections. Select Guild at the Item Box to restore them.
+• Each quest starts with normal charge on the Red Scroll. Red defaults to Water Strike, Courage, Spinning Bludgeon, Keeping Sway and Impact Burst. Blue defaults to Water Strike, Strength, Spinning Bludgeon: Charge, Silkbind Spinning Bludgeon and Impact Crater.
+
+• Press X repeatedly for the overhead combo and upswing. A uses Side Smash or Water Strike. After a parry, press X or A for the upswing, charge, evade or let the move end. Water Strike can parry multiple incoming hits during its active window. A fresh hit can interrupt the success animation. Without a parry, follow with A for Big Bang. Continue with A after each hit connects.
+• Hold Charge and tap A to switch between normal charge and the current scroll's Courage or Strength. Returning to normal gives brief invulnerability and full charge. Release Charge to attack. Movement affects the attack and travel. B evades. Y sheathes.
+• With Courage, hold Charge again during the first swing, release for the second and charge again for the finisher. Powered hits can trigger a follow-up. On the third swing only the final impact qualifies. A timed roll during the transitions to stages two and three can preserve the chain.
+• Release a full normal charge while moving to spin. Time X for different finishers. With Spinning Bludgeon: Charge, hold Charge again during the spin and tap A to enter Courage or Strength.
+• Press ZL+X+A for Switch Skill Swap. Follow with a direction and B for Swap Evade. With the weapon drawn, ZL+X uses Silkbind Spinning Bludgeon, Dash Breaker or Keeping Sway. ZL+A uses Impact Crater or Impact Burst. Impact Crater costs two Wirebugs. Each other Silkbind costs one. Impact Burst lasts 60 seconds and adds delayed hits to qualifying charged attacks.
+• With the weapon sheathed, use ZL+X to Wiredash upward, ZL+A to go forward or ZL+ZR to aim. Press A in flight to hang, a direction and B to evade, or X to jump attack. Default controls follow GU's shoulder swap. Use Charge while drawn or Charge+X+A to draw into a charge after Wiredash or Wirefall. Separate controls use R to sprint and ZR to charge or draw into a charge. During eligible reactions, use ZL+B for Wirefall and steer with the stick.
+• After walking or rolling off a ledge with the Hammer drawn, press X for a jumping strike or hold Charge to charge in the air. With the Hammer sheathed, you can hang, Wiredash or draw in midair. Charge downhill to slide, then release for Midair Spinning Bludgeon or press B to jump. Transitions use GU terrain and collision geometry.
+• Three permanent Wirebugs use the Rise-style mods' Wirebug Whisperer Lv 3 recovery rules. Hammer-specific motion sounds, step and recovery variants and charge cues are included. GU handles equipment, appearance, monsters, final damage and status, shared hit feedback, voices and ambient sound. Slide eligibility depends on the slope in the direction of movement, so some terrain behaves differently from Sunbreak.
+
+Installation and settings
+
+Use Recomp with Forge and support for merging trimmed ARC files. Remove the previous version first. Place romfs and 说明.txt in mods/RiseHammer/. Check for mods/RiseHammer/romfs/nativeNX/plugins/rise_hammer.nro. Enable the mod and restart. Avoid competing replacements of the Hammer motion bank, collision data or Guild controls. If another mod replaces the style page, select Guild in GU and configure the Hammer in Forge.
+
+Forge is an alternative settings menu. Select a hunter and finish the current move. Open Forge with Insert on Windows. Under Plugin UI, expand Sunbreak Hammer. Edit both scrolls and select Apply and save. Editing a scroll leaves your combat scroll unchanged. Cancel or close the menu to discard previews. Sheathe before switching between Guild and Rise Style in Forge. A style change saved during a quest takes effect on the next departure. Check page 2 of Status for the active style. Existing v0.3 and v0.4 choices carry over to Red. Versions 0.5 through 0.7.4 retain the enable switch, both scrolls and shoulder settings.
+
+Style, scrolls and settings are saved per hunter in rise_hammer_a.bin and rise_hammer_b.bin. Changing GU equipment sets leaves these scrolls unchanged. Disable the mod and restart to restore GU. To clear preferences, exit the game and remove only those two files. Keep system.
+Tested in single player on Windows Recomp 0.23.4 with Forge 2.0.0. Android, multiplayer, physical controllers and the full range of weapon models remain untested.

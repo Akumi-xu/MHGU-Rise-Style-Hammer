@@ -1,0 +1,13 @@
+.tools/
+.cache/
+04_assets/
+02_build/
+Windows-MHGURecomp/
+__pycache__/
+*.bin
+*.arc
+*.pak
+*.nro
+*.zip
+*.keys
+.env
